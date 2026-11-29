@@ -1,0 +1,1 @@
+window.MANGA_CONFIG={API_BASE_URL:'https://YOUR-API-DOMAIN.example'};\n
